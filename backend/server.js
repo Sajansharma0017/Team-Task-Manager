@@ -20,7 +20,12 @@ const logger = require('./utils/logger');
 const app = express();
 app.set('trust proxy', 1); // Trust Railway's reverse proxy
 const server = http.createServer(app);
-const FRONTEND_URL = process.env.FRONTEND_URL || '*';
+const _FRONTEND_URL = process.env.FRONTEND_URL || '*';
+// Allow comma-separated list of origins in FRONTEND_URL env var
+const FRONTEND_URL = typeof _FRONTEND_URL === 'string' && _FRONTEND_URL.includes(',')
+  ? _FRONTEND_URL.split(',').map(s => s.trim())
+  : _FRONTEND_URL;
+
 const io = new Server(server, {
   cors: {
     origin: FRONTEND_URL,

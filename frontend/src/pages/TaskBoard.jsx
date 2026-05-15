@@ -328,7 +328,7 @@ export default function TaskBoard() {
         <div className="glass-panel" style={{marginBottom: '24px', padding: '16px', height: '180px', display: 'flex', flexDirection: 'column'}}>
           <h4 style={{marginBottom: '8px', color: 'var(--text-secondary)'}}>Status Overview</h4>
           <div style={{flex: 1}}>
-            <ResponsiveContainer width="100%" height="100%">
+            <ResponsiveContainer width="100%" height={160}>
               <BarChart layout="vertical" data={[
                 { name: 'To Do', count: tasks.filter(t => t.status === 'todo').length, color: 'var(--text-secondary)' },
                 { name: 'In Progress', count: tasks.filter(t => t.status === 'in-progress').length, color: 'var(--warning)' },

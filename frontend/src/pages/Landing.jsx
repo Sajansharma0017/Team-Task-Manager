@@ -67,12 +67,12 @@ export default function Landing() {
             </g>
           ))}
           {/* Spinning gear/cog accent top-right */}
-          <g transform="translate(93%,8%)" style={{animation:'spin 18s linear infinite',transformOrigin:'0 0'}} opacity="0.13">
+          <g style={{animation:'spin 18s linear infinite',transformOrigin:'0 0', transform: 'translate(93%,8%)'}} opacity="0.13">
             <circle cx="0" cy="0" r="22" fill="none" stroke="#6366F1" strokeWidth="3" strokeDasharray="6 4"/>
             <circle cx="0" cy="0" r="10" fill="none" stroke="#6366F1" strokeWidth="2"/>
           </g>
           {/* Spinning ring bottom-left */}
-          <g transform="translate(5%,90%)" style={{animation:'spin 24s linear infinite reverse',transformOrigin:'0 0'}} opacity="0.12">
+          <g style={{animation:'spin 24s linear infinite reverse',transformOrigin:'0 0', transform: 'translate(5%,90%)'}} opacity="0.12">
             <circle cx="0" cy="0" r="28" fill="none" stroke="#10B981" strokeWidth="3" strokeDasharray="8 5"/>
           </g>
         </svg>
@@ -126,7 +126,7 @@ export default function Landing() {
               <line x1="0" y1="30%" x2="100%" y2="30%" stroke="var(--primary)" strokeWidth="1" opacity="0.2" strokeDasharray="8 16" />
               <line x1="0" y1="65%" x2="100%" y2="65%" stroke="var(--success)" strokeWidth="1" opacity="0.18" strokeDasharray="8 16" />
               {/* Mini bar chart silhouette */}
-              <g transform="translate(72%,55%)" opacity="0.28" style={{animation:'pulse 4s ease-in-out infinite'}}>
+              <g opacity="0.28" style={{animation:'pulse 4s ease-in-out infinite', transform: 'translate(72%,55%)'}}>
                 <rect x="0" y="40" width="18" height="30" rx="3" fill="var(--primary)" />
                 <rect x="26" y="15" width="18" height="55" rx="3" fill="var(--success)" />
                 <rect x="52" y="25" width="18" height="45" rx="3" fill="var(--warning)" />
@@ -158,7 +158,7 @@ export default function Landing() {
                 <text x="42" y="178" fontSize="7" fill="white" textAnchor="middle">Done</text>
               </g>
               {/* Second mini card */}
-              <g transform="translate(5%,0)" style={{animation:'floatCard 9s ease-in-out infinite 2s'}} opacity="0.18">
+              <g style={{animation:'floatCard 9s ease-in-out infinite 2s', transform: 'translate(5%,0)'}} opacity="0.18">
                 <rect x="620" y="200" width="110" height="70" rx="8" fill="white" stroke="#F59E0B" strokeWidth="1.5"/>
                 <rect x="628" y="210" width="50" height="6" rx="3" fill="#F59E0B"/>
                 <rect x="628" y="222" width="75" height="4" rx="2" fill="#9ca3af"/>
@@ -351,12 +351,12 @@ export default function Landing() {
               <line key={i} x1={i*200} y1="0" x2={i*200+400} y2="100%" stroke="var(--primary)" strokeWidth="1" opacity="0.1" />
             ))}
             {/* Floating mini pie chart arcs — bigger and more visible */}
-            <g transform="translate(93%,25%)" opacity="0.35" style={{animation:'floatSlow 8s ease-in-out infinite'}}>
+              <g opacity="0.35" style={{animation:'floatSlow 8s ease-in-out infinite', transform: 'translate(93%,25%)'}}>
               <circle cx="0" cy="0" r="48" fill="none" stroke="var(--success)" strokeWidth="14" strokeDasharray="90 51" />
               <circle cx="0" cy="0" r="48" fill="none" stroke="var(--warning)" strokeWidth="14" strokeDasharray="40 141" strokeDashoffset="-90" />
               <circle cx="0" cy="0" r="48" fill="none" stroke="var(--primary)" strokeWidth="14" strokeDasharray="51 131" strokeDashoffset="-130" />
             </g>
-            {/* Extra bar chart silhouette left side */}
+              <g opacity="0.2" style={{animation:'pulse 5s ease-in-out infinite 1s', transform: 'translate(2%,40%)'}}>
             <g transform="translate(2%,40%)" opacity="0.2" style={{animation:'pulse 5s ease-in-out infinite 1s'}}>
               <rect x="0" y="50" width="16" height="30" rx="3" fill="var(--primary)" />
               <rect x="24" y="20" width="16" height="60" rx="3" fill="var(--success)" />

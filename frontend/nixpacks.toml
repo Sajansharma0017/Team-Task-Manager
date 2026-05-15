@@ -2,7 +2,7 @@
 cmds = ["npm install", "npm run build"]
 
 [phases.setup]
-nixPkgs = ["nodejs_20"]
+nixPkgs = ["nodejs_23"]
 
 [start]
 cmd = "node serve.js"
